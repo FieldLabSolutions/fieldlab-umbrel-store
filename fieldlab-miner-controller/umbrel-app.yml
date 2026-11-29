@@ -4,7 +4,7 @@ name: Miner Controller 3000
 tagline: Weather-driven heat controller for the home miners (Avalon Qs + BitAxe)
 icon: https://raw.githubusercontent.com/FieldLabSolutions/fieldlab-umbrel-store/main/fieldlab-miner-controller/icon.png
 category: bitcoin
-version: "1.6.9"
+version: "1.6.10"
 port: 8742
 description: >-
   Private LAN controller for home Avalon Q miners and BitAxes.
@@ -20,6 +20,16 @@ repo: ""
 support: ""
 gallery: []
 releaseNotes: >-
+  1.6.10: Settings uses the full width of the desktop window
+  (a 2- or 3-column card grid; still one column on a phone).
+  Weather status is in plain words, for example "Working ·
+  Gilmer airport station (KJXI)" instead of "OK · KJXI".
+  Other Settings status lines use the same plain wording.
+  On the dashboard, + Add Miner sits next to Add / Edit Room
+  by the title, and both buttons look the same. Includes
+  1.6.9 (Apollo mode on OS 2.1.2).
+
+
   1.6.9: Apollo Eco / Balanced / Turbo and the mode display now work on
   Apollo OS 2.1.2, which turns off GraphQL introspection. The card shows
   the real error if login or settings fail, instead of "Waiting for the
