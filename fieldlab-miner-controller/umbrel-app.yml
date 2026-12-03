@@ -4,7 +4,7 @@ name: Miner Controller 3000
 tagline: Weather-driven heat controller for the home miners (Avalon Qs + BitAxe)
 icon: https://raw.githubusercontent.com/FieldLabSolutions/fieldlab-umbrel-store/main/fieldlab-miner-controller/icon.png
 category: bitcoin
-version: "1.6.10"
+version: "1.6.11"
 port: 8742
 description: >-
   Private LAN controller for home Avalon Q miners and BitAxes.
@@ -20,6 +20,18 @@ repo: ""
 support: ""
 gallery: []
 releaseNotes: >-
+  1.6.11: Lab fan control on the dashboard, in the same pill style as
+  the pool switch. The button reads "Lab fan · 50%" on a green background
+  when the fan is on, and "Lab fan · Off" in grey when it is off. Tap
+  toggles on/off; six speed buttons (17/33/50/67/83/100%) set the speed.
+  Auto follows the Lab group's Avalon chip temperature (on at 50% above
+  70°C, 100% above 80°C, off only after it stays below 65°C for 5
+  minutes). A manual change pauses Auto until you tap Auto. The Home
+  Assistant fan entity id is set on the Settings page (empty by default).
+  Fan actions are written to the activity log. Includes 1.6.10 (Settings
+  full-width grid and plain status words).
+
+
   1.6.10: Settings uses the full width of the desktop window
   (a 2- or 3-column card grid; still one column on a phone).
   Weather status is in plain words, for example "Working ·
