@@ -4,7 +4,7 @@ name: Miner Controller 3000
 tagline: Weather-driven heat controller for the home miners (Avalon Qs + BitAxe)
 icon: https://raw.githubusercontent.com/FieldLabSolutions/fieldlab-umbrel-store/main/fieldlab-miner-controller/icon.png
 category: bitcoin
-version: "1.6.12"
+version: "1.6.13"
 port: 8742
 description: >-
   Private LAN controller for home Avalon Q miners and BitAxes.
@@ -20,6 +20,13 @@ repo: ""
 support: ""
 gallery: []
 releaseNotes: >-
+  1.6.13: Standby is now a manual override button on each Avalon Q card, next to
+  Auto, Eco, Standard and Super. It puts the miner into its own soft-off, has no
+  timer, and stays that way until you tap Auto or another mode, which wakes it
+  (about a minute). The card shows a clear Standby banner. Weather rules, indoor
+  control, the thermal guard, Block Party and the Lab fan rule never wake a miner
+  held in Standby. BitAxe and Apollo have no Standby button. Includes 1.6.12.
+  
   1.6.12: The Lab fan control moves out of the header and into the Lab
   Avalon miner card, as a full-width bar like Full details. It is
   collapsed by default, green when the fan is on, and tap expands it
