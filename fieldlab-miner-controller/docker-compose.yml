@@ -9,7 +9,7 @@ services:
 
   web:
     # Public multi-arch image (linux/arm64 + linux/amd64). Pinned by digest.
-    image: ghcr.io/fieldlabsolutions/miner-controller:1.6.12@sha256:f217a9a3dd7ad01620585f31fcd35139ba0fa3cb5ca141f082575280e1fe5722
+    image: ghcr.io/fieldlabsolutions/miner-controller:1.6.13@sha256:ddcc47b633993212ac86edf52e0ef1cf753738a45742020f5e7cfe5b8f219bec
     restart: on-failure
     user: "1000:1000"
     init: true
